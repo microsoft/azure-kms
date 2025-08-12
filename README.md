@@ -76,22 +76,6 @@ Create an `appsettings.json` file with your configuration:
 }
 ```
 
-## 📚 API Documentation
-
-### Key Operations
-
-- `POST /api/keys` - Create a new key
-- `GET /api/keys/{keyName}` - Get key information
-- `DELETE /api/keys/{keyName}` - Delete a key
-- `POST /api/keys/{keyName}/rotate` - Rotate a key
-
-### Cryptographic Operations
-
-- `POST /api/encrypt` - Encrypt data
-- `POST /api/decrypt` - Decrypt data
-- `POST /api/sign` - Sign data
-- `POST /api/verify` - Verify signature
-
 ## 🤝 Contributing
 
 We welcome contributions! Please see our [Contributing Guidelines](CONTRIBUTING.md) for details.
@@ -116,6 +100,7 @@ provided by the bot. You will only need to do this once across all repos using o
 This project has adopted the [Microsoft Open Source Code of Conduct](https://opensource.microsoft.com/codeofconduct/).
 For more information see the [Code of Conduct FAQ](https://opensource.microsoft.com/codeofconduct/faq/) or
 contact [opencode@microsoft.com](mailto:opencode@microsoft.com) with any additional questions or comments.
+
 
 ## 🏷️ Trademarks
 
