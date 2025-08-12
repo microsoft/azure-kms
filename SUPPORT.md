@@ -29,3 +29,35 @@ When filing issues, please use the appropriate template:
 3. Include relevant error messages and logs
 4. Provide steps to reproduce the issue
 5. Include your environment details (OS, .NET version, etc.)
+
+## Microsoft Support Policy
+
+Support for Azure KMS is provided through the following channels:
+
+- **Community Support**: GitHub Issues and Discussions
+- **Documentation**: Self-service documentation and tutorials
+- **Azure Support**: For Azure-specific issues, contact [Azure Support](https://azure.microsoft.com/en-us/support/)
+
+### Support Scope
+
+This project provides support for:
+- Installation and setup issues
+- Configuration problems
+- API usage questions
+- Bug reports and feature requests
+- Documentation improvements
+
+## Contributing to Support
+
+You can help improve support by:
+- Answering questions in GitHub Discussions
+- Improving documentation
+- Creating tutorials and examples
+- Reporting and fixing bugs
+- Suggesting new features
+
+## Contact Information
+
+- **Project Maintainers**: [@microsoft/azure-kms-maintainers](https://github.com/orgs/microsoft/teams/azure-kms-maintainers)
+- **Security Issues**: [Microsoft Security Response Center](https://msrc.microsoft.com/create-report)
+- **General Inquiries**: [opencode@microsoft.com](mailto:opencode@microsoft.com)
