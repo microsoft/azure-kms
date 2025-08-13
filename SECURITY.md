@@ -1,11 +1,6 @@
+<!-- BEGIN MICROSOFT SECURITY.MD V0.0.9 BLOCK -->
+
 # Security Policy
-
-## Supported Versions
-
-| Version | Supported          |
-| ------- | ------------------ |
-| 1.x.x   | :white_check_mark: |
-| < 1.0   | :x:                |
 
 ## Reporting a Vulnerability
 
@@ -109,6 +104,10 @@ We participate in the Microsoft Bug Bounty Program. More complete and detailed r
 
 We prefer all security-related communications to be in English to ensure proper understanding and response.
 
----
+## Policy
+
+Microsoft follows the principle of [Coordinated Vulnerability Disclosure](https://aka.ms/security.md/cvd).
 
 **Thank you for helping keep Azure KMS secure!** Your responsible disclosure helps protect our users and the broader community.
+
+<!-- END MICROSOFT SECURITY.MD BLOCK -->
